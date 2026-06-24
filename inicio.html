@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title></title>
+
+  
+  <link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+  
+  <header>
+
+    <div class="search-box">
+      <input 
+        type="text" 
+        id="pesquisa"
+        placeholder="Pesquisar..."
+        aria-label="Campo de pesquisa"
+      >
+      <button onclick="pesquisar()">
+        Buscar
+      </button>
+    </div>
+
+    <nav>
+
+      <a href="inicio.html" class="link-btn">
+        Início
+      </a>
+
+      <a href="contato.html" class="link-btn">
+        Serviços
+      </a>
+
+      <a href="site.html" class="link-btn">
+        estoque
+      </a>
+
+      <a href="contato.html" class="link-btn">
+        Contato
+      </a>
+
+    </nav>
+
+  </header>
+  
+  <main class="container">
+
+    <h1>tenis</h1>
+
+    <p>
+       venha conhecer a melhor loja da região
+    </p>
+
+  </main>
+ 
+  <script>
+    function pesquisar() {
+
+      const valor =
+        document.getElementById("pesquisa").value;
+
+      if(valor.trim() !== ""){
+
+        alert("Você pesquisou por: " + valor);
+
+      }else{
+
+        alert("Digite algo para pesquisar.");
+
+      }
+
+    }
+  </script>
+
+<div class="produto">
+
+    <img 
+      src="C:\Users\IFMA\Documents\FRONT\sara 3tii\p2.jpeg"
+      alt="pézinho calçados"
+    >
+  
+    <h2>pézinho calçados</h2>
+  
+    <p class="preco">
+      
+    </p>
+  <a href="site.html">
+    <button class="comprar-btn">
+        visitar
+      </button>
+    
+  </a>
+  </div>
+</body>
+</html>

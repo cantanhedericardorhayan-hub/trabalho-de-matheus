@@ -1,0 +1,23 @@
+body{
+    background-color: bisque;
+}
+.link-btn{
+    background: #0f172a;
+  
+    color: white;
+  
+    border: 2px solid #3b82f6;
+  
+    padding: 10px 18px;
+  
+    border-radius: 10px;
+  
+    text-decoration: none;
+  
+    transition: 0.3s;
+  
+    font-size: 15px;
+    font-weight: bold;
+  
+    display: inline-block;
+  }
